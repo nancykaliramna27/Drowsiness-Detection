@@ -12,6 +12,19 @@ The Drowsiness Detection with Alarm System is designed to detect driver fatigue 
 - OpenCV
 - TensorFlow and Keras
 
+## Installation
+
+### Clone the Repository
+
+```bash
+https://github.com/nancykaliramna27/Drowsiness-Detection.git
+
+```
+### Run the app
+```bash
+python app.py 
+```
+
 ## Working Screenshots
 
 <img width="975" height="577" alt="image" src="https://github.com/user-attachments/assets/f1dd1898-dbcb-42d2-935e-c46e78cc1948" />
